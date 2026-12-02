@@ -7,8 +7,12 @@ url: "https://mmaphill.github.io"
 permalink: /news/:title/
 markdown: kramdown
 
-# Them and Plugins
+# Theme and Plugins
 theme: minima
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+
+# Headers
+header_pages:
+  - projects/team-flo.md
