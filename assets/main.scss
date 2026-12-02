@@ -1,54 +1,240 @@
 ---
 ---
+// Phill Nunez ePortfolio: one dark theme for every page.
+// Colors come from the TeamFloApp brand: near-black, white text, Team Flo red.
 
-@import "minima";
+$bg: #0D0D0F;
+$surface: #141416;
+$line: #26262B;
+$line-strong: #3A3A40;
+$text: #E8E8EA;
+$text-soft: #B8B8BE;
+$text-muted: #9A9AA2;
+$white: #FFFFFF;
+$red: #C8102E;
+$red-light: #FF5A6A;
 
-// Bold the homepage title
-.home .page-heading {
-  font-weight: bold;
+$heading: 'Space Grotesk', system-ui, sans-serif;
+$body: 'Inter', system-ui, sans-serif;
+$mono: 'JetBrains Mono', ui-monospace, monospace;
+
+// ---------- Base ----------
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+
+body {
+  margin: 0;
+  background: $bg;
+  color: $text;
+  font-family: $body;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 
-// Header Polish
+h1, h2, h3, h4 { font-family: $heading; color: $white; line-height: 1.15; }
+
+a { color: $white; text-decoration: none; }
+a:hover { color: $red-light; }
+
+img { max-width: 100%; height: auto; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+
+.skip-link {
+  position: absolute; left: -9999px; top: 8px;
+  background: $white; color: $bg; padding: 8px 12px; border-radius: 6px; z-index: 20;
+  &:focus { left: 8px; }
+}
+
+:focus-visible { outline: 2px solid $red-light; outline-offset: 3px; }
+
+// ---------- Header and belt ----------
+
 .site-header {
-  border-bottom: 3px solid #2a6f6a;
-  padding: 1.5rem 0;
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(13, 13, 15, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #222226;
 }
 
-.site-title {
-  font-size: 1.75rem !important;
-  font-weight: 700;
-  letter-spacing: 0.5px;
+.header-row {
+  display: flex; flex-wrap: wrap; gap: 12px 24px;
+  align-items: center; justify-content: space-between;
+  padding-top: 16px; padding-bottom: 16px;
 }
 
-.site-title::after {
-  content: "Full-Stack Software Engineer";
-  display: block;
-  font-size: 0.75rem;
-  font-weight: 400;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: #6c757d;
-  margin-top: 0.25rem;
+.brand { font-family: $heading; font-weight: 700; font-size: 20px; }
+
+.site-nav {
+  display: flex; flex-wrap: wrap; gap: 8px 24px;
+  font-size: 15px; font-weight: 500;
+  a { color: $text-soft; padding: 4px 0; }
+  a:hover, a[aria-current="page"] { color: $white; }
+  a[aria-current="page"] { box-shadow: inset 0 -2px 0 $red; }
 }
 
-// Nav links
-.site-nav .page-link {
-  font-weight: 600;
-  letter-spacing: 0.3px;
-  position: relative;
+.belt { position: relative; height: 10px; display: flex; background: #1A1A1D; }
+.belt-progress {
+  position: absolute; left: 0; top: 0; bottom: 0; width: calc(100% - 248px);
+  background: #2A2A30; transform-origin: left; transform: scaleX(0);
+}
+.belt-rank {
+  margin-left: auto; width: 200px; background: $red;
+  display: flex; gap: 10px; justify-content: center; padding: 0 18px; position: relative;
+}
+.belt-tip { width: 48px; background: #141416; }
+.stripe {
+  width: 12px; background: #5A1520;
+  transition: background-color 0.3s ease;
+  &.earned { background: #F2F2F2; }
 }
 
-.site-nav .page-link::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -4px;
-  width: 0;
-  height: 2px;
-  background: #2a6f6a;
-  transition: width 0.25s ease;
+// ---------- Shared pieces ----------
+
+.eyebrow {
+  margin: 0 0 12px; font-family: $mono; font-size: 14px;
+  color: $red-light; letter-spacing: 0.08em; text-transform: uppercase;
 }
 
-.site-nav .page-link::hover::after {
-  width: 100%;
+.section { padding: 88px 0; }
+.section-alt { background: $surface; border-top: 1px solid #222226; border-bottom: 1px solid #222226; }
+.section-title { margin: 0; font-size: 44px; }
+.section-lead { margin: 16px 0 40px; font-size: 18px; color: $text-soft; max-width: 720px; }
+
+.btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn {
+  display: inline-block; padding: 14px 24px; border-radius: 10px; font-weight: 600;
+  border: 1px solid $line-strong; color: $white; min-height: 44px;
+  &:hover { border-color: $red-light; color: $white; }
+}
+.btn-primary { background: $red; border-color: $red; &:hover { background: #A50D26; border-color: #A50D26; } }
+.btn-light { background: $white; border-color: $white; color: $bg; &:hover { color: $bg; background: #E2E2E6; } }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; font-size: 14px; }
+.chips li { padding: 6px 12px; border: 1px solid #333338; border-radius: 999px; color: $text; }
+
+.card { padding: 28px; border: 1px solid $line; border-radius: 14px; background: $bg; }
+.card h3 { margin: 0; font-size: 21px; }
+.card p { margin: 10px 0 0; font-size: 15px; color: $text-soft; }
+.card .meta { margin: 0 0 8px; font-size: 13px; color: $text-muted; }
+.card .stack { margin-top: 14px; font-family: $mono; font-size: 12px; color: $text-muted; }
+a.card { display: block; &:hover { border-color: $red; } }
+
+.grid-auto { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+
+// ---------- Homepage ----------
+
+.hero { padding: 88px 0 72px; }
+.hero h1 { margin: 0; font-size: clamp(40px, 6vw, 64px); max-width: 900px; }
+
+.split {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2px; margin: 56px 0 40px; background: #222226; border-radius: 16px; overflow: hidden;
+}
+.split > div { background: $surface; padding: 40px; }
+.split p { margin: 12px 0 24px; font-size: 17px; color: $text-soft; }
+.split-label { font-family: $heading; font-size: 28px; font-weight: 700; color: $white; margin: 0 !important; }
+.split-label.code { font-family: $mono; font-size: 26px; font-weight: 500; color: $red-light; }
+
+.feature { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; }
+.feature > * { flex: 1 1 460px; min-width: 0; }
+.feature h2 { margin: 0; font-size: 48px; }
+.feature-lead { margin: 16px 0 0; font-size: 18px; color: $text-soft; }
+
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 32px 0; }
+.stat { padding: 20px; background: $bg; border: 1px solid $line; border-radius: 12px; }
+.stat strong { display: block; font-family: $heading; font-size: 32px; color: $white; line-height: 1.2; }
+.stat span { font-size: 14px; color: $text-muted; }
+
+// TeamFloApp screenshots (store images that already include a phone frame)
+.shots { display: flex; gap: 20px; justify-content: center; }
+.shots img {
+  width: 46%; max-width: 260px; height: auto; border-radius: 20px;
+  border: 1px solid $line; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+}
+.shots img:first-child { margin-top: 48px; }
+
+.gallery {
+  display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; margin: 0 0 32px;
+  scroll-snap-type: x mandatory;
+  img { flex: 0 0 auto; width: 220px; height: auto; border-radius: 16px; border: 1px solid $line; scroll-snap-align: start; }
+}
+
+.belts { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.belt-card { border: 1px solid $line; border-radius: 14px; overflow: hidden; }
+.belt-card .bar { height: 14px; }
+.belt-card .body { padding: 22px; }
+.belt-card .level { margin: 0; font-size: 13px; color: $text-muted; }
+.belt-card h3 { margin: 6px 0 0; font-size: 19px; }
+.belt-card p:last-child { margin: 8px 0 0; font-size: 14px; color: $text-soft; line-height: 1.55; }
+.belt-card.next { border-color: #3A1A20; .level { color: $red-light; } }
+.bar.white { background: #F2F2F2; }
+.bar.blue { background: #2F6FE4; }
+.bar.purple { background: #7B4BC4; }
+.bar.brown { background: #7A4A2A; }
+.bar.black { background: #111113; display: flex; justify-content: flex-end; &::after { content: ""; width: 56px; background: $red; } }
+
+.contact h2 { margin: 0; font-size: 44px; }
+.contact p { margin: 16px 0 32px; font-size: 18px; color: $text-soft; max-width: 640px; }
+
+// ---------- Content pages ----------
+
+.page { padding-top: 72px; padding-bottom: 88px; max-width: 820px; }
+.page-header h1 { margin: 0 0 32px; font-size: clamp(34px, 5vw, 48px); }
+
+.prose {
+  color: $text-soft;
+  h2 { margin: 48px 0 16px; font-size: 30px; padding-bottom: 10px; border-bottom: 1px solid $line; }
+  h3 { margin: 32px 0 12px; font-size: 22px; }
+  h4 { margin: 24px 0 8px; font-size: 18px; }
+  p, ul, ol { margin: 0 0 18px; }
+  ul, ol { padding-left: 24px; }
+  li { margin-bottom: 8px; }
+  strong { color: $text; }
+  a { color: $red-light; text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: $white; }
+  hr { border: 0; border-top: 1px solid $line; margin: 48px 0; }
+  code { font-family: $mono; font-size: 0.88em; background: #1E1E22; padding: 2px 6px; border-radius: 4px; color: $text; }
+  pre { background: #1E1E22; padding: 16px; border-radius: 10px; overflow-x: auto; code { padding: 0; } }
+  blockquote { margin: 0 0 18px; padding: 4px 20px; border-left: 3px solid $red; color: $text; }
+  table { display: block; overflow-x: auto; width: 100%; border-collapse: collapse; margin: 0 0 24px; font-size: 15px; }
+  th, td { border: 1px solid $line; padding: 10px 14px; text-align: left; vertical-align: top; }
+  th { background: $surface; color: $white; font-weight: 600; }
+  .chips { margin: 0 0 24px; }
+  a.btn { text-decoration: none; color: $white; }
+  a.btn-light { color: $bg; }
+  .btn-row { margin: 0 0 24px; }
+  .callout { background: $surface; border: 1px solid $line; border-radius: 12px; padding: 24px; margin: 0 0 24px; }
+  .callout h3 { margin-top: 0; }
+  .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+  .two-col h3 { margin-top: 0; }
+}
+
+// ---------- Footer ----------
+
+.site-footer { border-top: 1px solid #222226; padding: 32px 0; font-size: 14px; color: $text-muted; }
+.footer-row { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; }
+.footer-row p { margin: 0; }
+.footer-links { display: flex; gap: 20px; a { color: $text-soft; } a:hover { color: $white; } }
+
+// ---------- Small screens ----------
+
+@media (max-width: 640px) {
+  .container { padding: 0 20px; }
+  .section { padding: 64px 0; }
+  .section-title, .contact h2, .feature h2 { font-size: 34px; }
+  .split > div { padding: 28px; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .shots img:first-child { margin-top: 0; }
+  .belt-progress { width: calc(100% - 168px); }
+  .belt-rank { width: 140px; gap: 8px; padding: 0 12px; }
+  .belt-tip { width: 28px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .stripe { transition: none; }
 }

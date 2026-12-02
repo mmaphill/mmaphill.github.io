@@ -1,10 +1,20 @@
 ---
 layout: page
-title: Team Flo - BJJ Community App
+title: TeamFloApp
+eyebrow: Featured project · Flutter · Firebase · Cloud Functions
 permalink: /projects/team-flo.html
 ---
 
-**Mobile Application** · Flutter • Firebase • Cloud Functions • Codemagic
+<p class="btn-row" style="margin-bottom: 32px;"><a class="btn btn-light" href="{{ site.teamflo_app_store }}">App Store</a> <a class="btn btn-light" href="{{ site.teamflo_google_play }}">Google Play</a></p>
+
+<div class="gallery" tabindex="0" aria-label="TeamFloApp screenshots (scroll sideways)">
+  <img src="{{ '/assets/img/teamflo/ss1.jpg' | relative_url }}" width="603" height="1311" loading="lazy" alt="Home: gym news, your streak and mat hours">
+  <img src="{{ '/assets/img/teamflo/ss2.jpg' | relative_url }}" width="603" height="1311" loading="lazy" alt="Join class in one tap: see what's next and sign up">
+  <img src="{{ '/assets/img/teamflo/ss3.jpg' | relative_url }}" width="603" height="1311" loading="lazy" alt="Log every session: classes, photos, energy and sleep">
+  <img src="{{ '/assets/img/teamflo/ss4.jpg' | relative_url }}" width="603" height="1311" loading="lazy" alt="Know your game: wins and losses by method and belt">
+  <img src="{{ '/assets/img/teamflo/ss5.jpg' | relative_url }}" width="603" height="1311" loading="lazy" alt="Track your rolls: rounds, submissions and techniques">
+  <img src="{{ '/assets/img/teamflo/ss6.jpg' | relative_url }}" width="603" height="1311" loading="lazy" alt="Your belt journey: profile, belt history and privacy controls">
+</div>
 
 A mobile app I designed and built on my own for a Brazilian Jiu-Jitsu gym. Members use it to track their training, follow the class schedule and connect with their teammates, and staff use it to run attendance, invites, announcements and analytics. It's live on the Apple App Store and Google Play, used by real members of Team Flo BJJ.
 

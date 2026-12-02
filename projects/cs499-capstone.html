@@ -1,298 +1,108 @@
 ---
 layout: page
-title: "Travlr Getaways Public Portal"
+title: "Travlr Getaways"
+eyebrow: "CS 499 capstone · Software engineering & design"
 permalink: /projects/cs499-capstone.html
-nav_title: "Travlr Getaways"
 ---
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-	<meta charset="UTF-8">
-	<!--<meta name="viewport" content="width=device-width, initial-scale=1.0">-->
-	<title>CS 499 Capstone - Travlr Getaways Public Portal</title>
-	<style>
-		*{
-			margin: 0;
-			padding: 0;
-			box-sizing: border-box;
-		}
+<ul class="chips">
+  <li>Full-Stack</li><li>Node.js</li><li>Angular</li><li>MongoDB</li><li>TypeScript</li><li>CS 499</li>
+</ul>
 
-		body {
-			font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-			line-height: 1.6;
-			color: #333;
-			background: #f4f4f4;
-		}
+<h2>Project Overview</h2>
+<p>A professional full-stack web application demonstrating software engineering best practices across two deployments. The admin portal enables authenticated administrators to manage travel packages through a secure, type-safe interface. The public portal delivers a responsive, performance-optimized browsing and search experience — including a custom-built search index, cached recommendations, and optimized database queries. Together, they demonstrate the application of design patterns, algorithmic problem-solving, and full-stack architectural improvements.</p>
 
-		.container {
-			max-width: 900px;
-			margin: 0 auto;
-			padding: 0 20px;
-		}
+<div class="callout">
+  <h3>Live Demo</h3>
+  <p><strong>Admin Portal:</strong> <a href="https://cs465-fullstack-production.up.railway.app/admin" target="_blank" rel="noopener noreferrer">Travlr Getaways Admin Page</a></p>
+  <p><strong>Public Portal:</strong> <a href="https://cs465-fullstack-production.up.railway.app/index" target="_blank" rel="noopener noreferrer">Travlr Getaways Home Page</a></p>
+  <p style="margin-bottom: 0;"><em>Both portals share the same backend, database, and authentication layer.</em></p>
+</div>
 
-		header {
-			color: #d4a574;
-			text-decoration: none;
-		}
+<h2>Key Features</h2>
+<div class="two-col">
+  <div>
+    <h3>Admin Portal</h3>
+    <ul>
+      <li><strong>Secure Authentication:</strong> JWT tokens with password hashing (crypto.pbkdf2)</li>
+      <li><strong>Trip Management:</strong> Full CRUD operations for travel packages</li>
+      <li><strong>Type Safety:</strong> End-to-end TypeScript with strict interfaces</li>
+      <li><strong>Authorization:</strong> Route guards preventing unauthorized access</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Public Portal</h3>
+    <ul>
+      <li><strong>Trip Search:</strong> Custom Trie-based prefix search across trip names, resorts, and codes (O(m) lookup)</li>
+      <li><strong>Smart Recommendations:</strong> LRU-cached, content-based recommendation engine (O(1) cached lookups)</li>
+      <li><strong>Optimized Rankings:</strong> MinHeap-based top-K trip selection (O(n log k))</li>
+      <li><strong>Database Performance:</strong> Indexed queries with .lean() optimization for read-heavy operations</li>
+    </ul>
+  </div>
+</div>
+<p><strong>Responsive Design:</strong> Both portals work on desktop and mobile devices.</p>
 
-		header a:hover {
-			text-decoration: underline;
-		}
+<h2>Technical Stack</h2>
+<div class="two-col">
+  <div>
+    <h3>Backend</h3>
+    <ul>
+      <li>Node.js &amp; Express.js</li>
+      <li>MongoDB &amp; Mongoose</li>
+      <li>Passport.js</li>
+      <li>JWT Authentication</li>
+      <li>Custom Middleware</li>
+    </ul>
+  </div>
+  <div>
+    <h3>Frontend</h3>
+    <ul>
+      <li>Angular 21 (standalone components)</li>
+      <li>TypeScript</li>
+      <li>RxJS</li>
+      <li>Bootstrap</li>
+      <li>Reactive Forms</li>
+    </ul>
+  </div>
+</div>
 
-		h2 {
-			margin-top: 2rem;
-			margin-bottom: 1rem;
-			border-bottom: 3px solid #d4a574;
-			padding-bottom: 0.5rem;
-			color: #2c3e50; 
-		}
+<h2>Software Engineering Improvements</h2>
+<ul>
+  <li><strong>40% Code Reduction:</strong> Service layer eliminated duplicate error handling</li>
+  <li><strong>100% Type Safety:</strong> TypeScript interfaces prevent runtime errors</li>
+  <li><strong>Centralized Error Handling:</strong> All errors managed from one location</li>
+  <li><strong>Design Patterns:</strong> Service Layer, Middleware, Observable, Dependency Injection</li>
+  <li><strong>Authentication/Authorization:</strong> JWT-based security with route protection</li>
+</ul>
 
-		h3 {
-			color: #d4a574;
-			margin-top: 1.5rem;
-			margin-bottom: 0.5rem;
-		}
+<h2>Artifacts and Documentation</h2>
+<ul>
+  <li><a href="https://youtu.be/g12Vaj7ZMaw" target="_blank" rel="noopener noreferrer">Code Review Video Part 1 (YouTube)</a></li>
+  <li><a href="https://youtu.be/QqyTjVK6HyY" target="_blank" rel="noopener noreferrer">Code Review Video Part 2 (YouTube)</a></li>
+  <li><a href="https://docs.google.com/viewer?url=https://mmaphill.github.io/artifacts/3-2-Narrative.docx&amp;embedded=true" target="_blank" rel="noopener noreferrer">Artifact Narrative (Software Engineering and Design)</a></li>
+  <li><a href="https://docs.google.com/viewer?url=https://mmaphill.github.io/artifacts/4-2-Narrative.docx&amp;embedded=true" target="_blank" rel="noopener noreferrer">Artifact Narrative (Algorithms and Data Structure)</a></li>
+  <li><a href="https://docs.google.com/viewer?url=https://mmaphill.github.io/artifacts/5-2-Narrative.docx&amp;embedded=true" target="_blank" rel="noopener noreferrer">Artifact Narrative (Database)</a></li>
+  <li><a href="https://github.com/mmaphill/cs465-fullstack" target="_blank" rel="noopener noreferrer">GitHub Repository (Source Code)</a></li>
+</ul>
 
-		.project-meta {
-			margin: 1.5rem 0;
-			display: flex;
-			flex-wrap: wrap;
-			gap: 0.5rem;
-		}
+<h2>What I Learned</h2>
+<ul>
+  <li>How architectural decisions compound over time affecting maintainability</li>
+  <li>The power of centralizing cross-cutting concerns like error handling</li>
+  <li>Type safety as a design tool, not just compiler enforcement</li>
+  <li>Authentication as a system-wide architectural concern</li>
+  <li>Incremental improvement is safer than wholesale refactoring</li>
+  <li>Local development assumptions (like hardcoded ports and paths) can silently break the moment code moves to a different environment</li>
+  <li>Configuration and infrastructure are as much a part of the engineering discipline as the application code itself</li>
+</ul>
 
-		.badge {
-			display: inline-block;
-			background: #e8e8e8;
-			padding: 0.4rem 0.8rem;
-			border-radius: 20px;
-			font-size: 0.9rem;
-			color: #555;
-		}
+<h2>CS 499 Learning Outcomes Met</h2>
+<ul>
+  <li><strong>Analyze and Evaluate Software Architecture:</strong> Identified and addressed structural weaknesses</li>
+  <li><strong>Apply Professional Software Engineering Practices:</strong> Implemented SOLID principles and design patterns</li>
+  <li><strong>Design and Implement Complex Systems:</strong> Full-stack coordination across multiple layers</li>
+  <li><strong>Communicate Technical Decisions:</strong> Documented rationale for all architectural choices</li>
+</ul>
 
-		.demo-link {
-			background: #f9f9f9;
-			padding: 1.5rem;
-			border-radius: 8px;
-			margin: 2rem 0;
-			border-left: 4px solid #d4a574;
-		}
-
-		.demo-link h3 {
-			color: #d4a547;
-			font-weight: bold;
-			text-decoration: none;
-			font-size: 1.05rem;
-		}
-
-		.demo-link a:hover {
-			text-decoration: underline;
-		}
-
-		.demo-link p {
-			margin: 0.5rem 0;
-		}
-
-		.tech-stack {
-			display: grid;
-			grid-template-columns: 1fr 1fr;
-			gap: 2rem;
-			margin: 1.5rem 0;
-		}
-
-		.tech-stack ul {
-			margin-left: 1.5rem;
-		}
-		
-		.tech-stack li {
-			margin-bottom: 0.5rem;
-		}
-
-		.artifact-links {
-			background: #f9f9f9;
-			padding: 1.5rem;
-			border-radius: 8px;
-			margin: 2rem 0;
-		}
-
-		.artifact-links a {
-			display: inline-block;
-			margin: 0.5rem 1rem 0.5rem 0;
-			color: #d4a547;
-			text-decoration: none;
-			font-weight: bold;
-		}
-
-		.artifact-links a:hover {
-			text-decoration: underline;
-		}
-
-		ul {
-			margin-left: 2rem;
-			line-height: 1.8;
-		}
-
-		li {
-			margin-bottom: 0.5rem;
-		}
-
-		.back-link {
-			margin-top: 3rem;
-			padding-top: 2rem;
-			border-top: 1px solid #ddd;
-		}
-
-		.back-link a {
-			color: #d4a574;
-			text-decoration: none;
-			font-weight: bold;
-		}
-
-		.back-link a:hover {
-			text-decoration: underline;
-		}
-
-		footer {
-			background: #2c3e50;
-			color: #999;
-			text-align: center;
-			padding: 2rem;
-			margin-top: 3rem;
-		}
-
-		@media (max-width: 768px) {
-			h1 {
-				font-size: 1.8rem;
-			}
-
-			.tech-stack {
-				grid-template-columns: 1fr;
-			}
-		}
-	</style>
-</head>
-<body>
-	<header>
-	</header>
-
-	<main class="container">
-		<p><em>CS 499 Capstone - Software Engineering & Design</em></p>
-
-		<div class="project-meta">
-			<span class="badge">Full-Stack</span>
-			<span class="badge">Node.js</span>
-			<span class="badge">Angular</span>
-			<span class="badge">MongoDB</span>
-			<span class="badge">TypeScript</span>
-			<span class="badge">CS 499</span>
-		</div>
-
-		<h2>Project Overview</h2>
-		<p>
-			A professional full-stack web application demonstrating software engineering best practices across two deployments. The admin portal enables authenticated administrators to manage travel packages through a secure, type-safe interface. The public portal delivers a responsive, performance-optimized browsing and search experience — including a custom-built search index, cached recommendations, and optimized database queries. Together, they demonstrate the application of design patterns, algorithmic problem-solving, and full-stack architectural improvements.
-		</p>
-
-		<div class="demo-link">
-			<h3>Live Demo</h3>
-			<p>
-				<br />
-				<strong>Admin Portal</strong><br>
-				<a href="https://cs465-fullstack-production.up.railway.app/admin" target="_blank">Travlr Getaways Admin Page</a><br /><br />
-				<strong>Public Portal</strong><br />
-				<a href="https://cs465-fullstack-production.up.railway.app/index" target="_blank">Travlr Getaways Home Page</a>
-			</p>
-		</div>
-		<p><em>Note: Both portals share the same backend, database, and authentication layer.</em></p>
-
-		<h2>Key Features</h2>
-
-		<h3>Admin Portal</h3>
-		<ul>
-			<li><strong>Secure Authentication:</strong> JWT tokens with password hashing (crypto.pbkdf2)</li>
-			<li><strong>Trip Management:</strong> Full CRUD operations for travel packages</li>
-			<li><strong>Type Safety:</strong> End-to-end TypeScript with strict interfaces</li>
-			<li><strong>Authorization:</strong> Route guards preventing unauthorized access</li>
-		</ul>
-
-		<h3>Public Portal</h3>
-		<ul>
-			<li><strong>Trip Search:</strong> Custom Trie-based prefix search across trip names, resorts, and codes (O(m) lookup)</li>
-			<li><strong>Smart Recommendations:</strong> LRU-cached, content-based recommendation engine (O(1) cached lookups)</li>
-			<li><strong>Optimized Rankings:</strong> MinHeap-based top-K trip selection (O(n log k))</li>
-			<li><strong>Database Performance:</strong> Indexed queries with .lean() optimization for read-heavy operations</li>
-		</ul>
-
-		<p><strong>Responsive Design:</strong> Both portals work on desktop and mobile devices.</p>
-
-		<h2>Technical Stack</h2>
-		<div class="tech-stack">
-			<div>
-				<h3>Backend</h3>
-				<ul>
-					<li>Node.js & Express.js</li>
-					<li>MongoDB & Mongoose</li>
-					<li>Passport.js</li>
-					<li>JWT Authentication</li>
-					<li>Custom Middleware</li>
-				</ul>
-			</div>
-			<div>
-				<h3>Frontend</h3>
-				<ul>
-					<li>Angular 21 (standalone components)</li>
-					<li>TypeScript</li>
-					<li>RxJS</li>
-					<li>Bootstrap</li>
-					<li>Reactive Forms</li>
-				</ul>
-			</div>
-		</div>
-
-		<h2>Software Engineering Improvements</h2>
-		<ul>
-			<li><strong>40% Code Reduction:</strong> Service layer eliminated duplicate error handling</li>
-			<li><strong>100% Type Safety:</strong> TypeScript interfaces prevent runtime errors</li>
-			<li><strong>Centralized Error Handling: </strong>All errors managed from one location</li>
-			<li><strong>Design Patterns:</strong> Service Layer, Middleware, Observable, Dependency Injection</li>
-			<li><strong>Authentication/Authorization</strong> JWT-based security with route protection</li>
-		</ul>
-
-		<h2>Artifacts and Documentation</h2>
-		<div class="artifact-links">
-			<a href="https://youtu.be/g12Vaj7ZMaw" target="_blank">Code Review Video Part 1 (YouTube)</a>
-			<a href="https://youtu.be/QqyTjVK6HyY" target="_blank">Code Review Video Part 2 (YouTube)</a>
-			<a href="https://docs.google.com/viewer?url=https://mmaphill.github.io/artifacts/3-2-Narrative.docx&embedded=true" target="_blank">Artifact Narrative (Software Engineering and Design)</a><br>
-			<a href="https://docs.google.com/viewer?url=https://mmaphill.github.io/artifacts/4-2-Narrative.docx&embedded=true" target="_blank">Artifact Narrative (Algorithms and Data Structure)</a>
-			<a href="https://docs.google.com/viewer?url=https://mmaphill.github.io/artifacts/5-2-Narrative.docx&embedded=true" target="_blank">Artifact Narrative (Database)</a>
-			<a href="https://github.com/mmaphill/cs465-fullstack" target="_blank">GitHub Repository (Source Code)</a><br>
-		</div>
-
-		<h2>What I Learned</h2>
-		<ul>
-			<li>How architectural decisions compound over time affecting maintainability</li>
-			<li>The power of centralizing cross-cutting concerns like error handling</li>
-			<li>Type safety as a design tool, not just compiler enforcement</li>
-			<li>Authentication as a system-wide architectural concern</li>
-			<li>Incremental improvement is safer than wholesale refactoring</li>
-			<li>Local development assumptions (like hardcoded ports and paths) can silently break the moment code moves to a different environment</li>
-			<li>Configuration and infrastructure are as much a part of the engineering discipline as the application code itself</li>
-		</ul>
-
-		<h2>CS 499 Learning Outcome Met</h2>
-		<ul>
-			<li><strong>Analyze and Evaluate Software Architecture:</strong> Identified and addressed structural weaknesses</li>
-			<li><strong>Apply Professional Software Engineering Practices:</strong> Implemented SOLID principles and design patterns</li>
-			<li><strong>Design and Implement Complex Systems:</strong> Full-stack coordination across multiple layers</li>
-			<li><strong>Communicate Technical Decisions:</strong> Documented rationale for all architectural choices</li>
-		</ul>
-
-		<div class="back-link">
-			<a href="../index.html">Back to Portfolio</a>
-		</div>
-	</main>
-
-	<footer>
-		<p>&copy; 2026 Phill Nunez - Computer Science Student at SNHU | <a href="https://github.com/mmaphill" style="color: #d4a574; text-decoration: none;">GitHub Profile</a></p>
-	</footer>
-</body>
-</html>
+<hr>
+<p><a href="{{ '/' | relative_url }}">← Back to portfolio</a> · <a href="{{ '/self-assessment.html' | relative_url }}">Read the self-assessment</a></p>

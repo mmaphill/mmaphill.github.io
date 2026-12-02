@@ -1,0 +1,13 @@
+# The menu at the top of every page, in order.
+# Pages not listed here (like the Team Flo privacy and delete-account
+# pages) still work at their links; they just don't show in the menu.
+- title: TeamFloApp
+  url: /projects/team-flo.html
+- title: Journey
+  url: /#journey
+- title: Projects
+  url: /#projects
+- title: Self-Assessment
+  url: /self-assessment.html
+- title: Contact
+  url: /#contact

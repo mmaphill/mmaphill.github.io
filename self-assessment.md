@@ -1,12 +1,13 @@
 ---
-layout: home
+layout: page
 title: Professional Self-Assessment
-nav_title: Self-Assessment
+eyebrow: CS 499 · Southern New Hampshire University
+permalink: /self-assessment.html
 ---
 
 Completing my Computer Science degree at Southern New Hampshire University has changed how I approach software development. I am no longer looking at applications simply as code blocks that work. I see architecture, performance, security, maintainability, and how each decision affects the rest of the system.
 
-My CS 499 capstone, Travlr Getaways, is example of the growth I have experienced. I took an existing full-stack application and improved it across software engineering, algorithms and data structures, and database performance. The result was not just new functionality, but a more maintainable, efficient, and secure application.
+My CS 499 capstone, Travlr Getaways, is an example of the growth I have experienced. I took an existing full-stack application and improved it across software engineering, algorithms and data structures, and database performance. The result was not just new functionality, but a more maintainable, efficient, and secure application.
 
 ## **Enhancement Focus**
 
@@ -56,18 +57,18 @@ Each enhancement demonstrates not only the technical changes that were made, but
 ## **CS 499 Capstone Project**
 
 ### Travlr Getaways Admin Portal
-Full-Stack Web Application | Software Engineering & Design Enhancement
+Full-Stack Web Application · Software Engineering & Design Enhancement
 
 A professional full-stack application demonstrating software engineering best practices. This project showcases architectural improvements including design patterns, type safety, centralized error handling, and secure authentication—all guided by code review feedback.
 
 ### Travlr Getaways Public Portal
-Full-Stack Web Application | Search & Performance Optimization
+Full-Stack Web Application · Search & Performance Optimization
 
 A responsive, performance-optimized public portal for browsing and searching travel packages. This project showcases custom algorithmic design - including Trie-based search index, LRU-cached recommendations, and MinHeap trip ranking - paired with optimized database queries and a type-safe, full-stack architecture.
 
 Technologies: Node.js • Angular • MongoDB • TypeScript • Express
 
-[View Project Details](projects/cs499-capstone.html) | [GitHub Repository](https://github.com/mmaphill/cs465-fullstack) | <a href="https://cs465-fullstack-production.up.railway.app/admin" target="_blank" rel="noopener noreferrer">Admin Portal Demo</a> | <a href="https://cs465-fullstack-production.up.railway.app/index" target="_blank" rel="noopener noreferrer">Public Portal Demo</a>
+[View Project Details](/projects/cs499-capstone.html) · [GitHub Repository](https://github.com/mmaphill/cs465-fullstack) · <a href="https://cs465-fullstack-production.up.railway.app/admin" target="_blank" rel="noopener noreferrer">Admin Portal Demo</a> · <a href="https://cs465-fullstack-production.up.railway.app/index" target="_blank" rel="noopener noreferrer">Public Portal Demo</a>
 
 ---
 

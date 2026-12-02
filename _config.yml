@@ -1,19 +1,29 @@
 # Site Settings
 title: "Phill Nunez"
-description: "A website to showcase my Projects"
+description: "Full-stack software engineer. I build software for the kind of businesses I've actually run."
 url: "https://mmaphill.github.io"
+author: "Phill Nunez"
+
+# Contact links (shown on the homepage and footer; leave one blank to hide it)
+email: "phill.w.nunez@gmail.com"            # e.g. you@example.com
+github: "mmaphill"
+linkedin: "https://www.linkedin.com/in/phillwnunez/"         # full URL, e.g. https://www.linkedin.com/in/your-name
+resume: "/assets/Phill Nunez Resume.docx"           # e.g. /assets/Phill-Nunez-Resume.pdf
+
+# TeamFloApp store links
+teamflo_app_store: "https://apps.apple.com/app/id6804066948"
+teamflo_google_play: "https://play.google.com/store/apps/details?id=com.teamflobjj.app"
 
 # Build Settings
 permalink: /news/:title/
 markdown: kramdown
 
-# Theme and Plugins
-theme: minima
+# Plugins (the minima theme is no longer used: the site has its own layouts)
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
 
-# Headers
-header_pages:
-  - Self-Assessment
-  - projects/team-flo.md
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
