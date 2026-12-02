@@ -4,9 +4,7 @@ title: Team Flo - BJJ Community App
 permalink: /projects/team-flo.html
 ---
 
-# Team Flo: BJJ Community App
-
-**Mobile Application** | Flutter • Firebase • Cloud Functions • Codemagic
+**Mobile Application** · Flutter • Firebase • Cloud Functions • Codemagic
 
 A mobile app I designed and built on my own for a Brazilian Jiu-Jitsu gym. Members use it to track their training, follow the class schedule and connect with their teammates, and staff use it to run attendance, invites, announcements and analytics. It's live on the Apple App Store and Google Play, used by real members of Team Flo BJJ.
 
@@ -18,7 +16,10 @@ Team Flo gives members one place to manage their training and stay connected wit
 
 The app has grown from a single-gym app into a **multi-gym platform**, built so other BJJ gyms can run their own branded version with their own data kept separate.
 
-**Status:** Live on the App Store and Google Play (version 1.4.0) | **Platforms:** iOS and Android | **Role:** Sole developer | **CI/CD:** Codemagic
+- **Status:** Live on the App Store and Google Play (version 1.4.0)
+- **Platforms:** iOS and Android
+- **Role:** Sole developer
+- **CI/CD:** Codemagic
 
 ---
 
