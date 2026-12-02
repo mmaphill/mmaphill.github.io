@@ -15,5 +15,5 @@ plugins:
 
 # Headers
 header_pages:
-  - self-assessment.md
+  - Self-Assessment
   - projects/team-flo.md
